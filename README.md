@@ -1,12 +1,12 @@
 # Hi there!
 
 I'm Antonio Braccolino, I'm 28 and I'm a Computer Engineer.
-Currently I am working as a Cybersecurity Consultant at Deloitte.
+Currently I am working as a Senior Consultant at EY (Ernst & Young), in Identity & Access Management. Before that I spent almost four years at Deloitte.
 
 I am passionate about technology, innovation, and tackling challenging tasks. My curiosity drives me to constantly improve my skills and expand my knowledge across various subjects, both within and beyond my field.
 I am always on the lookout for new opportunities to put my knowledge into practice and grow professionally.
 
-I currently work at Deloitte, focusing on Identity & Access Management (IAM) and Customer Identity & Access Management (CIAM). My work involves designing and implementing secure identity architectures, authentication systems, and access governance solutions for enterprise environments.
+I currently work at EY, focusing on Identity & Access Management (IAM) and Customer Identity & Access Management (CIAM). My work involves designing and implementing secure identity architectures, authentication systems, and access governance solutions for enterprise environments.
 
 I have experience working with leading identity platforms such as SailPoint, Ping Identity, Okta, Auth0, OneLogin, and Microsoft Entra ID, with a strong focus on modern authentication standards and scalable identity architectures.
 
